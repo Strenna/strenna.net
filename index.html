@@ -1,28 +1,31 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>strenna.net · Alessandro Penna</title>
-<meta name="description" content="Alessandro Penna, IT Manager. Sistemi, sicurezza e processi digitali.">
+<meta name="description" content="Alessandro Penna, CTO at M1 Energia. 20 years in software engineering, data, security and AI. Founder of TARGA and PagaGiusto.">
 <style>
   :root { --fg:#111; --muted:#666; --bg:#fff; }
   html,body { margin:0; background:var(--bg); color:var(--fg); }
   body {
     font-family: "SF Mono", Menlo, Monaco, "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace;
     font-size: 14px; line-height: 1.55;
-    max-width: 78ch; margin: 0 auto; padding: 48px 20px 64px;
+    max-width: 80ch; margin: 0 auto; padding: 48px 20px 64px;
   }
   pre.logo { margin:0 0 8px; font: inherit; font-size: clamp(8px, 2.4vw, 14px); line-height:1.15; overflow-x:auto; }
   .prompt::before { content:"$ "; color:var(--muted); }
-  h1,h2 { font-size:inherit; font-weight:bold; margin:0; }
+  h1,h2,h3 { font-size:inherit; font-weight:bold; margin:0; }
   h2 { margin-top:28px; }
   h2::before { content:"## "; color:var(--muted); }
+  h3 { margin-top:14px; }
   p { margin:6px 0; }
   ul { list-style:none; padding:0; margin:6px 0; }
+  li { padding-left:2ch; text-indent:-2ch; }
   li::before { content:"- "; color:var(--muted); }
   .muted { color:var(--muted); }
   a { color:inherit; }
+  footer { margin-top:36px; padding-top:12px; border-top:1px dashed #bbb; }
   .cursor { display:inline-block; width:0.6em; background:var(--fg); animation:blink 1.1s steps(1) infinite; }
   @keyframes blink { 50% { opacity:0; } }
   @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
@@ -37,46 +40,50 @@
 
 <p class="prompt">whoami</p>
 <h1>Alessandro Penna</h1>
-<p>IT Manager · Systems, Security &amp; Digital Processes</p>
-<p class="muted">Spello (PG), Italia</p>
+<p>CTO @ M1 Energia · Founder of TARGA and PagaGiusto</p>
+<p class="muted">Umbria, Italy</p>
 
-<h2>profilo</h2>
-<p>IT Manager con oltre 15 anni di esperienza nella progettazione, gestione e supervisione di sistemi informativi complessi a supporto del business. Background tecnico solido (software, infrastrutture, sicurezza) unito a un forte orientamento ai processi, all'affidabilità dei servizi e alla protezione dei dati.</p>
+<h2>about</h2>
+<p>20 years in software engineering, from freelance web work to leading development teams and architecting production platforms. I work across full-stack development, data pipelines, secure architectures and AI-driven automation, and I care most about systems that stay reliable when real traffic and messy data hit them.</p>
 
-<h2>esperienza</h2>
-<p><b>ICTlabs S.p.A.</b> · IT Manager / Senior Technologist <span class="muted">· apr 2010 – presente</span></p>
+<h2>projects</h2>
+<h3><a href="https://usetarga.app">TARGA</a> <span class="muted">· usetarga.app · 2026 – present</span></h3>
+<p>Market intelligence for classic and collectible cars. TARGA aggregates auction results and live marketplace listings across ~3,100 models and 156 brands, and turns them into a 0–100 score with BUY / WATCH / AVOID signals, price trends and AI-assisted buying guides in Italian and English.</p>
+<p>Designed and built alone. Most of the engineering goes into data quality: matching listing titles to models across sources, keeping replicas, continuations and restomods out of the averages, and estimating trends on small, noisy samples. A wrong number that looks right is worse than no number at all.</p>
+
+<h3><a href="https://pagagiusto.it">PagaGiusto</a> <span class="muted">· pagagiusto.it</span></h3>
+<p>Find out if you are overpaying for electricity and gas in Italy. Upload a bill and an AI reads it (anonymized in the browser, never stored), estimates what you really pay and compares it against the full ARERA open-data catalogue of offers, ranked by estimated cost. No sponsored placements and no commissions. It also tracks wholesale PUN and PSV prices and alerts you when switching would save money.</p>
+
+<h2>experience</h2>
+<h3>M1 Energia · Chief Technology Officer <span class="muted">· nov 2026 – present</span></h3>
+<p>Leading technology for an energy company.</p>
+
+<h3>ICTlabs <span class="muted">· 2010 – 2026</span></h3>
+<p>Promotional, loyalty and cashback platforms for brands such as P&amp;G, Reckitt, Kimberly-Clark, Generali, Barilla, Ferrero and Vittoria Assicurazioni.</p>
 <ul>
-  <li>Supervisione dei sistemi informativi aziendali e delle piattaforme core business</li>
-  <li>Gestione di sistemi digitali a supporto di marketing e processi operativi</li>
-  <li>Definizione e miglioramento continuo dei processi IT interni</li>
-  <li>Coordinamento tecnico per l'integrazione con partner e fornitori esterni</li>
-  <li>Continuità operativa, sicurezza dei dati e affidabilità dei servizi</li>
+  <li><b>Senior Solution Architect, Automation &amp; Data Integration</b> <span class="muted">(2022 – 2026)</span>: OCR-based auto-validation for cashback and prize campaigns, AWS infrastructure ownership (EC2, RDS, CloudWatch), integration patterns with CRMs and client data, React dashboards for real-time campaign visibility.</li>
+  <li><b>Development Team Lead</b> <span class="muted">(2018 – 2022)</span>: backend leadership, AI-driven internal tools, in-house automation of validation steps previously outsourced, REST APIs, OCR pipelines, logging and retry mechanisms on Linux.</li>
+  <li><b>Full Stack Developer</b> <span class="muted">(2010 – 2022)</span>: PHP/MySQL platforms for high-traffic consumer campaigns, end to end from requirements to production.</li>
 </ul>
 
-<h2>competenze</h2>
+<h3>Freelance developer &amp; sysadmin <span class="muted">· 2002 – 2011</span></h3>
+<p>Web development, system administration and consulting.</p>
+
+<h2>skills</h2>
 <ul>
-  <li>IT governance e processi aziendali</li>
-  <li>Sistemi informativi e digitalizzazione</li>
-  <li>Sicurezza dei dati e protezione delle informazioni</li>
-  <li>Integrazione software e gestione fornitori</li>
-  <li>Linux (CentOS, RedHat) · MySQL, PostgreSQL · architetture web e API · automazione e logging</li>
+  <li>AI &amp; data: LLM integration, OCR pipelines, data quality, predictive analytics</li>
+  <li>Security: cryptography, secure protocols, data protection</li>
+  <li>Development: PHP, JavaScript/Node.js, Python, Java, React, Angular, REST APIs</li>
+  <li>Data &amp; infra: MySQL, PostgreSQL, AWS, Linux (Ubuntu, CentOS, RedHat)</li>
+  <li>Leadership: technical direction, solution design, bridging business and engineering</li>
 </ul>
 
-<h2>formazione</h2>
-<ul>
-  <li>Laurea in Ingegneria dell'Informazione · Università degli Studi di Perugia</li>
-  <li>Cybersecurity: Ethical Hacking &amp; Network Security, Cyber Security &amp; Data Protection, Intrusion Detection &amp; PCAP Analysis (Snort)</li>
-</ul>
+<h2>education</h2>
+<p>Information Engineering · University of Perugia</p>
 
-<h2>lingue</h2>
-<p>Italiano (madrelingua) · Inglese (C1) · Francese, Spagnolo (base)</p>
-
-<h2>contatti</h2>
-<ul>
-  <li><a href="https://it.linkedin.com/in/strenna">linkedin.com/in/strenna</a></li>
-  <li><a href="mailto:alessandro.penna@gmail.com">alessandro.penna@gmail.com</a></li>
-</ul>
-
-<p style="margin-top:32px"><span class="prompt"></span><span class="cursor">&nbsp;</span></p>
+<footer>
+  <p class="prompt">open <a href="https://www.linkedin.com/in/strenna">linkedin.com/in/strenna</a></p>
+  <p><span class="prompt"></span><span class="cursor">&nbsp;</span></p>
+</footer>
 </body>
 </html>
